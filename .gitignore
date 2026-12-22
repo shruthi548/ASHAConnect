@@ -1,0 +1,57 @@
+
+# Secrets and environment files
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Python
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Flutter and Dart generated files
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+build/
+
+# Android generated and private files
+**/android/.gradle/
+**/android/local.properties
+**/android/key.properties
+**/android/*.jks
+**/android/*.keystore
+
+# IDE files
+.idea/
+.vscode/
+*.iml
+
+# Node and React
+node_modules/
+dist/
+npm-debug.log*
+
+# Logs and temporary files
+*.log
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Local database files
+*.sqlite
+*.sqlite3
+*.db
+
+
+# Unfinished admin dashboard
+/admin-web/
